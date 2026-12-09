@@ -45,23 +45,26 @@ export default function DeveloperPortfolio() {
 
   const projects = [
     {
-      title: "E-Commerce Website",
-      description: "Built a full-stack e-commerce platform with product browsing, user authentication, shopping cart, order management, and REST API integration using Flask and React.",
-      tech: ["React", "Flask", "Python", "REST API", "MySQL"],
-      imageSrc: "images/ecom.jpg"
+      title: "Customer Support AI Agent",
+      description: "An AI-powered customer support chatbot that answers questions from company documents and FAQs using Retrieval-Augmented Generation (RAG). It uses tool calling to check order status, create tickets, and raise refund requests. It also provides source citations and hands off to a human agent when needed. Built with FastAPI, PostgreSQL with pgvector for vector search, and a React chat interface.",
+      tech: ["Python", "FastAPI", "PostgreSQL", "pgvector", "React", "RAG", "AI Chatbot", "LLM"],
+      imageSrc: "images/ai-chatbot.jpg",
+      link: "https://github.com/romanzapatmar/support-agent"
     },
     {
-      title: "RestAPI using FastAPI",
-      description: "Built a RESTful API using FastAPI with JWT authentication, CRUD operations, SQLAlchemy ORM, request validation using Pydantic, and MySQL database integration.",
-      tech: ["FastAPI", "Python", "SQLAlchemy", "MySQL", "JWT"],
-      imageSrc: "images/restapi.jpg"
+      title: "Predictive Maintenance System",
+      description: "A machine learning system that predicts equipment failures from sensor data such as temperature, vibration, and pressure. This lets maintenance happen before breakdowns, reducing downtime and cost. The work involved data cleaning, feature engineering, and training models with Scikit-learn. The trained model is served through a FastAPI REST endpoint for real-time predictions.",
+      tech: ["Python", "FastAPI", "Scikit-learn", "Machine Learning", "Predictive Maintenance", "REST API"],
+      imageSrc: "images/Predictive Maintenance System.jpg",
+      link: "https://github.com/romanzapatmar/predictive-maintenance-system"
     },
     {
-      title: "Portfolio CMS",
+      title: "Job Portal Platform",
       description:
-        "A responsive portfolio management platform for developers and agencies.",
-      tech: ["React", "Javascript", "EmailJS"],
-      imageSrc: "images/websitecms.jpg"
+        "A full-stack job portal where admins can post and manage jobs and review candidate applications. Candidates can register, apply for jobs, and track their application status. It has separate authentication for admins and candidates. Built with FastAPI for the backend, React for the frontend, and PostgreSQL as the database.",
+      tech: ["Python", "FastAPI", "React", "PostgreSQL", "Full-Stack Development", "Job Portal"],
+      imageSrc: "images/job-portal.jpg",
+      link: "https://github.com/romanzapatmar/Job-Portal"
     },
   ];
 
@@ -242,7 +245,7 @@ export default function DeveloperPortfolio() {
           <div className="row g-5 align-items-center">
             <div className="col-lg-5">
               <img
-                src="/images/aboutme.png"
+                src="/images/aboutme.jpeg"
                 alt="About"
                 className="img-fluid rounded-5 shadow-lg"
               />
@@ -266,7 +269,7 @@ export default function DeveloperPortfolio() {
               <div className="row mt-4 g-4">
                 <div className="col-md-6">
                   <div className="p-4 rounded-4 bg-dark border border-secondary h-100 text-white">
-                    <h4 className="fw-bold">3+ Years Experience</h4>
+                    <h4 className="fw-bold">4+ Years Experience</h4>
                     <p className="text-secondary mb-0">
                       Working on backend development projects.
                     </p>
@@ -353,9 +356,9 @@ export default function DeveloperPortfolio() {
                       ))}
                     </div>
 
-                    <button className="btn btn-primary rounded-pill w-100">
-                      View Case Study
-                    </button>
+                    <a href={project.link}className="btn btn-primary rounded-pill w-100" target="_blank" rel="noopener noreferrer">
+                      View Project
+                    </a>
                   </div>
                 </div>
               </div>
